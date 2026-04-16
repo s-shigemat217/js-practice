@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="main">
+<h1 class="title">TODO List</h1>
+  <table class="table form-table">
+    <tr>
+      <th>タスク</th>
+      <th>期日</th>
+      <th>重要度</th>
+    </tr>
+    <tr>
+      <td><input type="text" id="todoInput" placeholder="Enter a new task"></td>
+      <td><input type="date" id="dueDate"></td>
+      <td>
+        <select id="priority">
+          <option value="high">高</option>
+          <option value="medium">中</option>
+          <option value="low">低</option>
+        </select>
+      </td>
+    </tr>
+  </table>
+  <!-- <button id="addButton">Add</button> -->
+  <table class="table">
+    <tr>
+      <th>No.</th>
+      <th>タスク</th>
+      <th>期日</th>
+      <th>残り日数</th>
+      <th>重要度</th>
+      <th>進捗状況</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>テストタスク</td>
+      <td>2024-07-01</td>
+      <td>5日</td>
+      <td>高</td>
+      <td>未着手</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>別のタスク</td>
+      <td>2024-07-15</td>
+      <td>20日</td>
+      <td>中</td>
+      <td>進行中</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>さらに別のタスク</td>
+      <td>2024-08-01</td>
+      <td>35日</td>
+      <td>低</td>
+      <td>完了</td>
+    </tr>
+  </table>
+  </main>
+  
+</body>
+</html>

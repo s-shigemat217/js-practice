@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+/* reset margin and padding */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*  basic styling */
+body {
+  width: 100%;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  background-color: #d6d6d6;
+}
+.main {
+  width: clamp(600px, 80%, 1280px);
+  margin: 0 auto;
+}
+
+/* title styling */
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  th{
+    background-color: #f2f2f2;
+    padding: 10px;
+    text-align: left;
+  }
+  td{
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+  }
+}
+.form-table{
+  margin-bottom: 20px;
+  td{
+    width: 30%;
+    &:first-child{
+      width: 60%;
+    }
+    &:last-child{
+      width: 10%;
+    }
+  }
+}
+
+/* button styling */
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* input styling */
+input,select {
+  width: 100%;
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
